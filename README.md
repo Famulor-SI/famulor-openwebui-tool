@@ -1,8 +1,8 @@
 # Famulor Tool for Open WebUI
 
-<img src="https://www.famulor.io/images/famulor-fav.png" alt="Famulor" width="64" />
+<img src="assets/logo.png" alt="Famulor" width="64" />
 
-Use [Famulor](https://famulor.io) AI voice agents from any chat in [Open WebUI](https://openwebui.com).
+Use [Famulor](https://www.famulor.io) from any chat in [Open WebUI](https://openwebui.com). Famulor is AgentOS: One AI agent. Every channel. (AI native business agents for customer communication; voice is one channel of several.) This tool covers the voice side through the Famulor public API v1.
 The tool talks to the Famulor public API v1 (`https://app.famulor.io/api/v1`) with your own API key.
 
 ## Functions
@@ -21,12 +21,7 @@ List results are trimmed to the useful fields, and long transcripts are shortene
 
 ## Installation
 
-### Option A: import from openwebui.com
-1. Open the Famulor tool page on [openwebui.com](https://openwebui.com) (Community → Tools) and click **Get**.
-2. Enter the URL of your Open WebUI instance and click **Import to WebUI**.
-3. Check the code in the editor that opens, then click **Save**.
-
-### Option B: paste the file manually
+### Option A: paste the file manually
 1. In Open WebUI, go to **Workspace → Tools → + (Create)**.
 2. Paste the content of [`famulor_tool.py`](famulor_tool.py), set the name to `Famulor`, and click **Save**.
 
@@ -60,6 +55,11 @@ FAMULOR_TEST_API_KEY=fam_... venv-test/bin/python -m pytest -q tests/test_live.p
 ```
 
 The live tests only call read endpoints. They never place calls.
+
+## Links
+
+- Famulor app: [app.famulor.io](https://app.famulor.io), website: [www.famulor.io](https://www.famulor.io), API docs: [docs.famulor.io](https://docs.famulor.io)
+- More from Famulor: [Famulor-Skill](https://github.com/Famulor-SI/Famulor-Skill), [Famulor-MCP](https://github.com/Famulor-SI/Famulor-MCP), [famulor-python](https://github.com/Famulor-SI/famulor-python) (`pip install famulor`)
 
 ## License
 

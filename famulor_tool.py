@@ -1,12 +1,12 @@
 """
 title: Famulor
 author: famulor
-author_url: https://famulor.io
-funding_url: https://famulor.io
+author_url: https://www.famulor.io
+funding_url: https://www.famulor.io
 icon_url: https://www.famulor.io/images/famulor-fav.png
 version: 0.1.0
 license: MIT
-description: Famulor AI voice agents in Open WebUI. List assistants, campaigns and calls, read call details (summary, transcript) and, on explicit request, start an outbound call or add a lead to a campaign via the Famulor public API v1.
+description: Famulor (AgentOS) in Open WebUI, voice channel. List assistants, campaigns and calls, read call details (summary, transcript) and, on explicit request, start an outbound call or add a lead to a campaign via the Famulor public API v1.
 requirements: requests
 """
 

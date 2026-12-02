@@ -54,7 +54,7 @@ def test_frontmatter():
     ):
         assert fm.get(k), k
     assert fm["author"] == "famulor"
-    assert fm["author_url"] == "https://famulor.io"
+    assert fm["author_url"] == "https://www.famulor.io"
     assert fm["license"] == "MIT"
     assert fm["icon_url"] == "https://www.famulor.io/images/famulor-fav.png"
 

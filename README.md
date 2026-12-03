@@ -5,6 +5,10 @@
 Use [Famulor](https://www.famulor.io) from any chat in [Open WebUI](https://openwebui.com). Famulor is AgentOS: One AI agent. Every channel. (AI native business agents for customer communication; voice is one channel of several.) This tool covers the voice side through the Famulor public API v1.
 The tool talks to the Famulor public API v1 (`https://app.famulor.io/api/v1`) with your own API key.
 
+## Start with a read-only check
+
+[Install the tool](#installation), set your API key in Valves, and enable the tool for a model. Then ask: **“List my Famulor assistants.”** This checks the connection without making a phone call. Keep outbound actions for an explicitly authorized test.
+
 ## Functions
 
 | Function | Endpoint | Type |
@@ -21,7 +25,7 @@ List results are trimmed to the useful fields, and long transcripts are shortene
 
 ## Installation
 
-### Option A: paste the file manually
+### Paste the tool file
 1. In Open WebUI, go to **Workspace → Tools → + (Create)**.
 2. Paste the content of [`famulor_tool.py`](famulor_tool.py), set the name to `Famulor`, and click **Save**.
 
